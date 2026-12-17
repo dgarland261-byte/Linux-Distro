@@ -1,12 +1,24 @@
 #!/bin/bash
 
-set -e
+set -Eeuo pipefail
+
+cd "$(dirname "$(readlink -f "$0")")"
+
+if ! command -v lb >/dev/null 2>&1; then
+    echo "Error: live-build (lb) is not installed." >&2
+    echo "Install it on a Debian 13 host, then run ./build.sh again." >&2
+    exit 1
+fi
 
 echo "================================"
 echo "       Building OurDistro"
 echo "================================"
 
-sudo lb clean --purge
+if [[ $EUID -eq 0 ]]; then
+    lb clean --purge
+else
+    sudo lb clean --purge
+fi
 
 lb config \
     --distribution trixie \
@@ -21,10 +33,15 @@ lb config \
     --mirror-binary-security "http://deb.debian.org/debian-security" \
     --debian-installer live \
     --win32-loader false \
-    --binary-images iso \
+    --binary-images iso-hybrid \
+    --bootappend-live "boot=live components quiet splash username=live"
 
 echo ""
 echo "Debian Live configuration complete."
 echo "Starting build..."
 
-sudo lb build
+if [[ $EUID -eq 0 ]]; then
+    lb build
+else
+    sudo lb build
+fi
