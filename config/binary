@@ -10,13 +10,13 @@ LB_BINARY_FILESYSTEM="fat16"
 LB_APT_INDICES="true"
 
 # Set boot parameters
-LB_BOOTAPPEND_LIVE="boot=live components quiet splash"
+LB_BOOTAPPEND_LIVE="boot=casper maybe-ubiquity quiet splash username=live"
 
 # Set boot parameters
 LB_BOOTAPPEND_INSTALL=""
 
 # Set boot parameters
-LB_BOOTAPPEND_LIVE_FAILSAFE="boot=live components memtest noapic noapm nodma nomce nosmp nosplash vga=788"
+LB_BOOTAPPEND_LIVE_FAILSAFE="boot=casper maybe-ubiquity memtest noapic noapm nodma nomce nosmp nosplash vga=788"
 
 # Set BIOS bootloader
 LB_BOOTLOADER_BIOS="syslinux"
@@ -50,10 +50,10 @@ LB_ZSYNC="true"
 LB_BUILD_WITH_CHROOT="true"
 
 # Set debian-installer
-LB_DEBIAN_INSTALLER="live"
+LB_DEBIAN_INSTALLER="false"
 
 # Set debian-installer suite
-LB_DEBIAN_INSTALLER_DISTRIBUTION="stable"
+LB_DEBIAN_INSTALLER_DISTRIBUTION="noble"
 
 # Set debian-installer preseed filename/url
 LB_DEBIAN_INSTALLER_PRESEEDFILE=""
@@ -71,13 +71,13 @@ LB_HDD_SIZE="10000"
 LB_HDD_PARTITION_START=""
 
 # Set iso author
-LB_ISO_APPLICATION="Debian Live"
+LB_ISO_APPLICATION="OurDistro Ubuntu KDE Live"
 
 # Set iso preparer
 LB_ISO_PREPARER="live-build 3.0~a57-1; http://packages.qa.debian.org/live-build"
 
 # Set iso publisher
-LB_ISO_PUBLISHER="Debian Live project; http://live.debian.net/; debian-live@lists.debian.org"
+LB_ISO_PUBLISHER="OurDistro"
 
 # Set iso volume (max 32 chars)
 LB_ISO_VOLUME="OurDistro Live"

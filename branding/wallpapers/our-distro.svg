@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0d2d55"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="20%" r="55%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow)"/>
+  <circle cx="150" cy="900" r="260" fill="#22d3ee" opacity=".08"/>
+  <circle cx="1720" cy="180" r="300" fill="#a78bfa" opacity=".12"/>
+  <text x="120" y="920" fill="#ffffff" font-family="Noto Sans, sans-serif" font-size="96" font-weight="700">OurDistro</text>
+  <text x="124" y="985" fill="#bae6fd" font-family="Noto Sans, sans-serif" font-size="34">Ubuntu + KDE Plasma</text>
+</svg>

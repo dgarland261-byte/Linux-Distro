@@ -40,7 +40,7 @@ LB_DEBCONF_FRONTEND="noninteractive"
 LB_DEBCONF_PRIORITY="critical"
 
 # Set initramfs hook
-LB_INITRAMFS="live-boot"
+LB_INITRAMFS="casper"
 
 # Set initramfs compression
 LB_INITRAMFS_COMPRESSION="gzip"
@@ -49,7 +49,7 @@ LB_INITRAMFS_COMPRESSION="gzip"
 LB_INITSYSTEM="systemd"
 
 # Set distribution mode
-LB_MODE="debian"
+LB_MODE="ubuntu"
 
 # Set system type
 LB_SYSTEM="live"

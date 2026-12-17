@@ -16,13 +16,13 @@ LB_UNION_FILESYSTEM="aufs"
 LB_INTERACTIVE="false"
 
 # Set keyring packages
-LB_KEYRING_PACKAGES="debian-archive-keyring"
+LB_KEYRING_PACKAGES="ubuntu-keyring"
 
 # Set kernel flavour to use (with arch)
 LB_LINUX_FLAVOURS_WITH_ARCH="amd64"
 
 # Set kernel packages to use
-LB_LINUX_PACKAGES="linux-image"
+LB_LINUX_PACKAGES="linux-generic"
 
 # Enable security updates
 LB_SECURITY="true"
