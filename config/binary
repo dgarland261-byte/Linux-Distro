@@ -1,7 +1,7 @@
 # config/binary - options for live-build(7), binary stage
 
 # Set image type
-LB_IMAGE_TYPE="iso"
+LB_IMAGE_TYPE="iso-hybrid"
 
 # Set image filesystem
 LB_BINARY_FILESYSTEM="fat16"
@@ -80,7 +80,7 @@ LB_ISO_PREPARER="live-build 3.0~a57-1; http://packages.qa.debian.org/live-build"
 LB_ISO_PUBLISHER="Debian Live project; http://live.debian.net/; debian-live@lists.debian.org"
 
 # Set iso volume (max 32 chars)
-LB_ISO_VOLUME="Debian stable 20260930-10:04"
+LB_ISO_VOLUME="OurDistro Live"
 
 # Set jffs2 eraseblock size
 LB_JFFS2_ERASEBLOCK=""
